@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Направления - Спортивная школа «СпортПрорыв»</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://i.pinimg.com/736x/ea/86/2b/ea862b481cc378fbfbc1abc6a2677be1.jpg" type="image/jpeg">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">
+                <img src="https://i.pinimg.com/736x/ea/86/2b/ea862b481cc378fbfbc1abc6a2677be1.jpg" alt="Логотип">
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+                    <li class="nav__item"><a href="about.html" class="nav__link">О школе</a></li>
+                    <li class="nav__item"><a href="directions.html" class="nav__link active">Направления</a></li>
+                    <li class="nav__item"><a href="schedule.html" class="nav__link">Расписание</a></li>
+                    <li class="nav__item"><a href="coaches.html" class="nav__link">Тренеры</a></li>
+                    <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <a href="tel:+71234567890" class="header__phone"><i class="fas fa-phone-alt"></i> +7 (123) 456-78-90</a>
+                <a href="#" class="btn btn--primary js-enroll">Записаться</a>
+                <button class="burger" id="burger" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Наши спортивные направления</h1>
+                <p>Выберите подходящий вид спорта для вашего ребенка</p>
+            </div>
+        </section>
+
+        <section class="directions-filter">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Все</button>
+                    <button class="filter-btn" data-filter="5-7">5–7 лет</button>
+                    <button class="filter-btn" data-filter="8-12">8–12 лет</button>
+                    <button class="filter-btn" data-filter="13-18">13–18 лет</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="all-directions">
+            <div class="container">
+                <div class="directions-grid">
+                    <!-- Карточки направлений -->
+                    <div class="direction-card" data-age="5-7">
+                        <img src="https://i.pinimg.com/1200x/25/db/c6/25dbc64f9ac28cb6f8a31fdfb3d24da9.jpg" alt="Футбол" class="direction-card__img">
+                        <h3>Футбол</h3>
+                        <p class="direction-meta">5–7 лет, 8–12 лет</p>
+                        <p class="direction-desc">Тренировки для детей, развитие координации и командного духа.</p>
+                        <a href="#" class="btn btn--primary btn--block js-enroll">Записаться</a>
+                    </div>
+                    <div class="direction-card" data-age="5-7">
+                        <img src="https://i.pinimg.com/1200x/6d/2d/5b/6d2d5bdf447c8b5c289e96748aa85f3f.jpg" alt="Плавание" class="direction-card__img">
+                        <h3>Плавание</h3>
+                        <p class="direction-meta">5–7 лет, 8–12 лет</p>
+                        <p class="direction-desc">Обучение всем стилям плавания, укрепление здоровья.</p>
+                        <a href="#" class="btn btn--primary btn--block js-enroll">Записаться</a>
+                    </div>
+                    <div class="direction-card" data-age="8-12">
+                        <img src="https://i.pinimg.com/736x/50/c7/c3/50c7c303b23c08700a82b5a2d0f5b615.jpg" alt="Гимнастика" class="direction-card__img">
+                        <h3>Гимнастика</h3>
+                        <p class="direction-meta">8–12 лет</p>
+                        <p class="direction-desc">Художественная и спортивная гимнастика, гибкость, грация.</p>
+                        <a href="#" class="btn btn--primary btn--block js-enroll">Записаться</a>
+                    </div>
+                    <div class="direction-card" data-age="13-18">
+                        <img src="https://i.pinimg.com/1200x/bb/2e/2f/bb2e2fb6a6dc27ea4d8525cbf0bc21d1.jpg" alt="Баскетбол" class="direction-card__img">
+                        <h3>Баскетбол</h3>
+                        <p class="direction-meta">13–18 лет</p>
+                        <p class="direction-desc">Командная игра, развитие выносливости и стратегии.</p>
+                        <a href="#" class="btn btn--primary btn--block js-enroll">Записаться</a>
+                    </div>
+                    <div class="direction-card" data-age="8-12">
+                        <img src="https://i.pinimg.com/736x/d7/58/f0/d758f02d5cc3850732d1e8bbc775ac8b.jpg" alt="Теннис" class="direction-card__img">
+                        <h3>Теннис</h3>
+                        <p class="direction-meta">8–12 лет</p>
+                        <p class="direction-desc">Обучение технике, развитие реакции и координации.</p>
+                        <a href="#" class="btn btn--primary btn--block js-enroll">Записаться</a>
+                    </div>
+                    <div class="direction-card" data-age="5-7">
+                        <img src="https://i.pinimg.com/1200x/95/b9/2d/95b92d012f8dd8f06746953b6d981e41.jpg" alt="Дзюдо" class="direction-card__img">
+                        <h3>Дзюдо</h3>
+                        <p class="direction-meta">5–7 лет, 8–12 лет</p>
+                        <p class="direction-desc">Борьба, дисциплина, самозащита.</p>
+                        <a href="#" class="btn btn--primary btn--block js-enroll">Записаться</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__col">
+                <img src="https://i.pinimg.com/736x/ea/86/2b/ea862b481cc378fbfbc1abc6a2677be1.jpg" alt="Логотип" class="footer__logo">
+                <p>Профессиональная спортивная школа для детей и подростков.</p>
+            </div>
+            <div class="footer__col">
+                <h4>Меню</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О школе</a></li>
+                    <li><a href="directions.html">Направления</a></li>
+                    <li><a href="coaches.html">Тренеры</a></li>
+                    <li><a href="schedule.html">Расписание</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Контакты</h4>
+                <p><i class="fas fa-phone"></i> +7 (123) 456-78-90</p>
+                <p><i class="fas fa-envelope"></i> info@sportschool.ru</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <p>&copy; 2025 Спортивная школа «СпортПрорыв». Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для записи -->
+    <div class="modal" id="enrollModal">
+        <div class="modal__overlay" id="modalOverlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" id="modalClose">&times;</button>
+            <h3>Запись на занятие</h3>
+            <form id="enrollForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Телефон" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email (необязательно)">
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Комментарий или пожелания" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary btn--block">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

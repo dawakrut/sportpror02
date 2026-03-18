@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спортивная школа «СпортПрорыв»</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://i.pinimg.com/736x/ea/86/2b/ea862b481cc378fbfbc1abc6a2677be1.jpg" type="image/jpeg">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">
+                <img src="https://i.pinimg.com/736x/ea/86/2b/ea862b481cc378fbfbc1abc6a2677be1.jpg" alt="Логотип">
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link active">Главная</a></li>
+                    <li class="nav__item"><a href="about.html" class="nav__link">О школе</a></li>
+                    <li class="nav__item"><a href="directions.html" class="nav__link">Направления</a></li>
+                    <li class="nav__item"><a href="schedule.html" class="nav__link">Расписание</a></li>
+                    <li class="nav__item"><a href="coaches.html" class="nav__link">Тренеры</a></li>
+                    <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <a href="tel:+71234567890" class="header__phone"><i class="fas fa-phone-alt"></i> +7 (123) 456-78-90</a>
+                <a href="#" class="btn btn--primary js-enroll">Записаться</a>
+                <button class="burger" id="burger" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero блок -->
+        <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://i.pinimg.com/1200x/86/4d/31/864d31b6fee18c35bc998f6a69d721d1.jpg') center/cover;">
+            <div class="container hero__container">
+                <h1 class="hero__title">Стань чемпионом вместе с нами!</h1>
+                <p class="hero__subtitle">Профессиональная спортивная школа для детей от 5 до 18 лет. Запишитесь на пробное занятие уже сегодня!</p>
+                <div class="hero__buttons">
+                    <a href="#" class="btn btn--primary btn--large js-enroll">Записаться на пробное</a>
+                    <a href="directions.html" class="btn btn--outline btn--large">Наши направления</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Преимущества -->
+        <section class="advantages">
+            <div class="container">
+                <h2 class="section-title">Почему выбирают нас?</h2>
+                <div class="advantages__grid">
+                    <div class="advantage-card">
+                        <i class="fas fa-medal advantage-card__icon"></i>
+                        <div class="advantage-card__number">10+</div>
+                        <p class="advantage-card__text">лет опыта</p>
+                    </div>
+                    <div class="advantage-card">
+                        <i class="fas fa-user-graduate advantage-card__icon"></i>
+                        <div class="advantage-card__number">20</div>
+                        <p class="advantage-card__text">тренеров высшей категории</p>
+                    </div>
+                    <div class="advantage-card">
+                        <i class="fas fa-users advantage-card__icon"></i>
+                        <div class="advantage-card__number">300+</div>
+                        <p class="advantage-card__text">воспитанников</p>
+                    </div>
+                    <div class="advantage-card">
+                        <i class="fas fa-dumbbell advantage-card__icon"></i>
+                        <div class="advantage-card__number">5</div>
+                        <p class="advantage-card__text">спортивных залов</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Популярные направления -->
+        <section class="popular-directions">
+            <div class="container">
+                <h2 class="section-title">Популярные направления</h2>
+                <div class="directions-grid">
+                    <div class="direction-card">
+                        <img src="https://i.pinimg.com/736x/63/76/0b/63760b7f930abe120e90b2f2f78b7418.jpg" alt="Футбол" class="direction-card__img">
+                        <h3 class="direction-card__title">Футбол</h3>
+                        <p class="direction-card__desc">Тренировки для детей от 5 лет, развитие координации и командного духа.</p>
+                        <a href="directions.html" class="direction-card__link">Подробнее <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="direction-card">
+                        <img src="https://i.pinimg.com/736x/bd/a9/c1/bda9c15e7dd71ba6206034c993dce6d0.jpg" alt="Плавание" class="direction-card__img">
+                        <h3 class="direction-card__title">Плавание</h3>
+                        <p class="direction-card__desc">Обучение всем стилям плавания, укрепление здоровья, группы для начинающих.</p>
+                        <a href="directions.html" class="direction-card__link">Подробнее <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="direction-card">
+                        <img src="https://i.pinimg.com/736x/64/87/36/6487366e52a61b20fb01431de00959e4.jpg" alt="Гимнастика" class="direction-card__img">
+                        <h3 class="direction-card__title">Гимнастика</h3>
+                        <p class="direction-card__desc">Художественная и спортивная гимнастика, гибкость, грация, сила.</p>
+                        <a href="directions.html" class="direction-card__link">Подробнее <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <a href="directions.html" class="btn btn--outline">Все направления</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Тренеры -->
+        <section class="coaches">
+            <div class="container">
+                <h2 class="section-title">Наши тренеры</h2>
+                <div class="coaches-grid">
+                    <div class="coach-card">
+                        <img src="https://i.pinimg.com/1200x/62/dd/c1/62ddc129a6f662f1147b777525463d31.jpg" alt="Иван Петров" class="coach-card__img">
+                        <h3 class="coach-card__name">Иван Петров</h3>
+                        <p class="coach-card__specialty">Футбол, стаж 12 лет</p>
+                        <p class="coach-card__exp">Мастер спорта, тренер юношеской сборной</p>
+                    </div>
+                    <div class="coach-card">
+                        <img src="https://i.pinimg.com/1200x/af/65/55/af6555a85c61a9dab0a38e0ef306a2e5.jpg" alt="Елена Смирнова" class="coach-card__img">
+                        <h3 class="coach-card__name">Елена Смирнова</h3>
+                        <p class="coach-card__specialty">Плавание, стаж 8 лет</p>
+                        <p class="coach-card__exp">КМС, победительница всероссийских соревнований</p>
+                    </div>
+                    <div class="coach-card">
+                        <img src="https://i.pinimg.com/1200x/d4/8f/ed/d48fed304f35cb0f6caa5fd5655f35a8.jpg" alt="Алексей Иванов" class="coach-card__img">
+                        <h3 class="coach-card__name">Анна Иванова</h3>
+                        <p class="coach-card__specialty">Гимнастика, стаж 15 лет</p>
+                        <p class="coach-card__exp">Заслуженный тренер России</p>
+                    </div>
+                    <div class="coach-card">
+                        <img src="https://i.pinimg.com/736x/50/e9/7b/50e97b11edbafc5a9c411624625edf82.jpg" alt="Ольга Кузнецова" class="coach-card__img">
+                        <h3 class="coach-card__name">Ольга Кузнецова</h3>
+                        <p class="coach-card__specialty">Баскетбол, стаж 7 лет</p>
+                        <p class="coach-card__exp">Чемпионка Европы среди юниоров</p>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <a href="coaches.html" class="btn btn--outline">Все тренеры</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Расписание (анонс) -->
+        <section class="schedule-preview">
+            <div class="container">
+                <h2 class="section-title">Расписание ближайших занятий</h2>
+                <div class="schedule-table">
+                    <div class="schedule-row schedule-row--header">
+                        <span>Время</span>
+                        <span>Группа (возраст)</span>
+                        <span>Тренер</span>
+                        <span>Зал</span>
+                        <span>Статус</span>
+                        <span></span>
+                    </div>
+                    <div class="schedule-row">
+                        <span>16:00–17:30</span>
+                        <span>Футбол (7–9 лет)</span>
+                        <span>Иван Петров</span>
+                        <span>Зал №1</span>
+                        <span class="status status--free">есть места</span>
+                        <span><a href="#" class="btn btn--small btn--primary js-enroll">Записаться</a></span>
+                    </div>
+                    <div class="schedule-row">
+                        <span>17:00–18:00</span>
+                        <span>Плавание (5–7 лет)</span>
+                        <span>Елена Смирнова</span>
+                        <span>Бассейн</span>
+                        <span class="status status--free">есть места</span>
+                        <span><a href="#" class="btn btn--small btn--primary js-enroll">Записаться</a></span>
+                    </div>
+                    <div class="schedule-row">
+                        <span>18:00–19:30</span>
+                        <span>Гимнастика (8–12 лет)</span>
+                        <span>Алексей Иванов</span>
+                        <span>Зал №3</span>
+                        <span class="status status--busy">мест нет</span>
+                        <span><a href="#" class="btn btn--small btn--disabled">Записаться</a></span>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <a href="schedule.html" class="btn btn--outline">Полное расписание</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Отзывы (слайдер) -->
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-title">Отзывы родителей и учеников</h2>
+                <div class="testimonials-slider" id="testimonialsSlider">
+                    <div class="testimonial-card active">
+                        <img src="https://i.pinimg.com/736x/a6/c3/4c/a6c34c6a0b86d8f2928575fcc52eaae2.jpg" alt="Анна" class="testimonial-card__img">
+                        <p class="testimonial-card__text">"Ребёнок ходит на футбол уже второй год. Тренеры замечательные, сын бежит на тренировки с удовольствием!"</p>
+                        <p class="testimonial-card__name">Анна, мама Артёма</p>
+                        <div class="testimonial-card__rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Дмитрий" class="testimonial-card__img">
+                        <p class="testimonial-card__text">"Отличная школа! Дочь занимается гимнастикой, вижу прогресс. Спасибо тренеру Алексею Ивановичу."</p>
+                        <p class="testimonial-card__name">Дмитрий, папа Софии</p>
+                        <div class="testimonial-card__rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <img src="https://i.pinimg.com/1200x/f3/7f/d0/f37fd09a2a34f0cf0630bc04777f908c.jpg" alt="Елена" class="testimonial-card__img">
+                        <p class="testimonial-card__text">"Плавание помогло укрепить здоровье сына. Очень чистая вода, внимательный персонал. Рекомендую!"</p>
+                        <p class="testimonial-card__name">Елена, мама Максима</p>
+                        <div class="testimonial-card__rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn slider-btn--prev" id="prevTestimonial"><i class="fas fa-chevron-left"></i></button>
+                    <div class="slider-dots" id="sliderDots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                    <button class="slider-btn slider-btn--next" id="nextTestimonial"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Галерея -->
+        <section class="gallery">
+            <div class="container">
+                <h2 class="section-title">Фото с мероприятий</h2>
+                <div class="gallery-grid">
+                    <img src="https://avatars.mds.yandex.net/i?id=40e3e883d2038cc1523ddf8b89b218bf_l-9068727-images-thumbs&n=13" alt="Соревнования">
+                    <img src="https://i.pinimg.com/736x/2a/97/3a/2a973a68c985c793f1d15f4cdba999fe.jpg" alt="Тренировка">
+                    <img src="https://avatars.mds.yandex.net/i?id=76192de6420c7d5679ec18539785d168_l-8306751-images-thumbs&n=13" alt="Награждение">
+                    <img src="https://i.pinimg.com/736x/eb/ff/c4/ebffc4caeb536e669bdced4659eeaa5c.jpg" alt="Команда">
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакты и карта -->
+        <section class="contacts-section">
+            <div class="container">
+                <div class="contacts-grid">
+                    <div class="contacts-info">
+                        <h2 class="section-title">Контакты</h2>
+                        <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Спортивная, д. 1</p>
+                        <p><i class="fas fa-phone"></i> +7 (123) 456-78-90</p>
+                        <p><i class="fas fa-envelope"></i> info@sportschool.ru</p>
+                        <p><i class="fas fa-clock"></i> Пн-Пт: 9:00–21:00, Сб: 10:00–18:00</p>
+                        <a href="#" class="btn btn--primary js-enroll">Связаться с нами</a>
+                    </div>
+                    <div class="contacts-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2245.372949648664!2d37.61841931593214!3d55.75371499999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46b54a5c7387f1c1%3A0x6b8b9b9b9b9b9b9b!2z0JzQvtGB0LrQstCwLCDQoNC+0YHRgdC40Y8!5e0!3m2!1sru!2sru!4v1620000000000!5m2!1sru!2sru" width="100%" height="350" style="border:0; border-radius:8px;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__col">
+                <img src="https://i.pinimg.com/736x/ea/86/2b/ea862b481cc378fbfbc1abc6a2677be1.jpg" alt="Логотип" class="footer__logo">
+                <p>Профессиональная спортивная школа для детей и подростков.</p>
+            </div>
+            <div class="footer__col">
+                <h4>Меню</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О школе</a></li>
+                    <li><a href="directions.html">Направления</a></li>
+                    <li><a href="coaches.html">Тренеры</a></li>
+                    <li><a href="schedule.html">Расписание</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Контакты</h4>
+                <p><i class="fas fa-phone"></i> +7 (123) 456-78-90</p>
+                <p><i class="fas fa-envelope"></i> info@sportschool.ru</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <p>&copy; 2025 Спортивная школа «СпортПрорыв». Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для записи -->
+    <div class="modal" id="enrollModal">
+        <div class="modal__overlay" id="modalOverlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" id="modalClose">&times;</button>
+            <h3>Запись на занятие</h3>
+            <form id="enrollForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Телефон" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email (необязательно)">
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Комментарий или пожелания" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary btn--block">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

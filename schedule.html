@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Расписание - Спортивная школа «СпортПрорыв»</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://i.pinimg.com/736x/ea/86/2b/ea862b481cc378fbfbc1abc6a2677be1.jpg" type="image/jpeg">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">
+                <img src="https://i.pinimg.com/736x/ea/86/2b/ea862b481cc378fbfbc1abc6a2677be1.jpg" alt="Логотип">
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+                    <li class="nav__item"><a href="about.html" class="nav__link">О школе</a></li>
+                    <li class="nav__item"><a href="directions.html" class="nav__link">Направления</a></li>
+                    <li class="nav__item"><a href="schedule.html" class="nav__link active">Расписание</a></li>
+                    <li class="nav__item"><a href="coaches.html" class="nav__link">Тренеры</a></li>
+                    <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <a href="tel:+71234567890" class="header__phone"><i class="fas fa-phone-alt"></i> +7 (123) 456-78-90</a>
+                <a href="#" class="btn btn--primary js-enroll">Записаться</a>
+                <button class="burger" id="burger" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Расписание занятий</h1>
+                <p>Выберите удобное время для тренировок</p>
+            </div>
+        </section>
+
+        <section class="schedule-filters">
+            <div class="container">
+                <div class="filter-group">
+                    <label for="sport-filter">Вид спорта:</label>
+                    <select id="sport-filter" class="filter-select">
+                        <option value="all">Все</option>
+                        <option value="football">Футбол</option>
+                        <option value="swimming">Плавание</option>
+                        <option value="gymnastics">Гимнастика</option>
+                        <option value="basketball">Баскетбол</option>
+                        <option value="tennis">Теннис</option>
+                        <option value="judo">Дзюдо</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="age-filter">Возрастная группа:</label>
+                    <select id="age-filter" class="filter-select">
+                        <option value="all">Все</option>
+                        <option value="5-7">5–7 лет</option>
+                        <option value="8-12">8–12 лет</option>
+                        <option value="13-18">13–18 лет</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="day-filter">День недели:</label>
+                    <select id="day-filter" class="filter-select">
+                        <option value="all">Все дни</option>
+                        <option value="monday">Понедельник</option>
+                        <option value="tuesday">Вторник</option>
+                        <option value="wednesday">Среда</option>
+                        <option value="thursday">Четверг</option>
+                        <option value="friday">Пятница</option>
+                        <option value="saturday">Суббота</option>
+                        <option value="sunday">Воскресенье</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <section class="full-schedule">
+            <div class="container">
+                <div class="schedule-table">
+                    <div class="schedule-row schedule-row--header">
+                        <span>Время</span>
+                        <span>Направление</span>
+                        <span>Группа (возраст)</span>
+                        <span>Тренер</span>
+                        <span>Зал</span>
+                        <span>Статус</span>
+                        <span></span>
+                    </div>
+                    <div class="schedule-row" data-sport="football" data-age="8-12" data-day="monday">
+                        <span>16:00–17:30</span>
+                        <span>Футбол</span>
+                        <span>8–12 лет</span>
+                        <span>Иван Петров</span>
+                        <span>Зал №1</span>
+                        <span class="status status--free">есть места</span>
+                        <span><a href="#" class="btn btn--small btn--primary js-enroll">Записаться</a></span>
+                    </div>
+                    <div class="schedule-row" data-sport="swimming" data-age="5-7" data-day="tuesday">
+                        <span>17:00–18:00</span>
+                        <span>Плавание</span>
+                        <span>5–7 лет</span>
+                        <span>Елена Смирнова</span>
+                        <span>Бассейн</span>
+                        <span class="status status--free">есть места</span>
+                        <span><a href="#" class="btn btn--small btn--primary js-enroll">Записаться</a></span>
+                    </div>
+                    <div class="schedule-row" data-sport="gymnastics" data-age="8-12" data-day="wednesday">
+                        <span>18:00–19:30</span>
+                        <span>Гимнастика</span>
+                        <span>8–12 лет</span>
+                        <span>Алексей Иванов</span>
+                        <span>Зал №3</span>
+                        <span class="status status--busy">мест нет</span>
+                        <span><a href="#" class="btn btn--small btn--disabled">Записаться</a></span>
+                    </div>
+                    <div class="schedule-row" data-sport="basketball" data-age="13-18" data-day="thursday">
+                        <span>19:00–20:30</span>
+                        <span>Баскетбол</span>
+                        <span>13–18 лет</span>
+                        <span>Ольга Кузнецова</span>
+                        <span>Зал №2</span>
+                        <span class="status status--free">есть места</span>
+                        <span><a href="#" class="btn btn--small btn--primary js-enroll">Записаться</a></span>
+                    </div>
+                    <div class="schedule-row" data-sport="tennis" data-age="8-12" data-day="friday">
+                        <span>15:30–17:00</span>
+                        <span>Теннис</span>
+                        <span>8–12 лет</span>
+                        <span>Анна Соколова</span>
+                        <span>Корт</span>
+                        <span class="status status--free">есть места</span>
+                        <span><a href="#" class="btn btn--small btn--primary js-enroll">Записаться</a></span>
+                    </div>
+                    <div class="schedule-row" data-sport="judo" data-age="5-7" data-day="saturday">
+                        <span>10:00–11:30</span>
+                        <span>Дзюдо</span>
+                        <span>5–7 лет</span>
+                        <span>Дмитрий Козлов</span>
+                        <span>Зал №4</span>
+                        <span class="status status--free">есть места</span>
+                        <span><a href="#" class="btn btn--small btn--primary js-enroll">Записаться</a></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__col">
+                <img src="https://i.pinimg.com/736x/ea/86/2b/ea862b481cc378fbfbc1abc6a2677be1.jpg" alt="Логотип" class="footer__logo">
+                <p>Профессиональная спортивная школа для детей и подростков.</p>
+            </div>
+            <div class="footer__col">
+                <h4>Меню</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О школе</a></li>
+                    <li><a href="directions.html">Направления</a></li>
+                    <li><a href="coaches.html">Тренеры</a></li>
+                    <li><a href="schedule.html">Расписание</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Контакты</h4>
+                <p><i class="fas fa-phone"></i> +7 (123) 456-78-90</p>
+                <p><i class="fas fa-envelope"></i> info@sportschool.ru</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <p>&copy; 2025 Спортивная школа «СпортПрорыв». Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для записи -->
+    <div class="modal" id="enrollModal">
+        <div class="modal__overlay" id="modalOverlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" id="modalClose">&times;</button>
+            <h3>Запись на занятие</h3>
+            <form id="enrollForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Телефон" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email (необязательно)">
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Комментарий или пожелания" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary btn--block">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

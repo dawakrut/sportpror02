@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тренеры - Спортивная школа «СпортПрорыв»</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://i.pinimg.com/736x/ea/86/2b/ea862b481cc378fbfbc1abc6a2677be1.jpg" type="image/jpeg">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">
+                <img src="https://i.pinimg.com/736x/ea/86/2b/ea862b481cc378fbfbc1abc6a2677be1.jpg" alt="Логотип">
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+                    <li class="nav__item"><a href="about.html" class="nav__link">О школе</a></li>
+                    <li class="nav__item"><a href="directions.html" class="nav__link">Направления</a></li>
+                    <li class="nav__item"><a href="schedule.html" class="nav__link">Расписание</a></li>
+                    <li class="nav__item"><a href="coaches.html" class="nav__link active">Тренеры</a></li>
+                    <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <a href="tel:+71234567890" class="header__phone"><i class="fas fa-phone-alt"></i> +7 (123) 456-78-90</a>
+                <a href="#" class="btn btn--primary js-enroll">Записаться</a>
+                <button class="burger" id="burger" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Наши тренеры</h1>
+                <p>Профессионалы с большим опытом и любовью к спорту</p>
+            </div>
+        </section>
+
+        <section class="coaches-list">
+            <div class="container">
+                <div class="coaches-grid">
+                    <!-- Карточки тренеров -->
+                    <div class="coach-card">
+                        <img src="https://i.pinimg.com/1200x/62/dd/c1/62ddc129a6f662f1147b777525463d31.jpg" alt="Иван Петров" class="coach-card__img">
+                        <h3 class="coach-card__name">Иван Петров</h3>
+                        <p class="coach-card__specialty">Футбол, стаж 12 лет</p>
+                        <p class="coach-card__exp">Мастер спорта, тренер юношеской сборной</p>
+                        <div class="coach-card__social">
+                            <a href="#"><i class="fab fa-vk"></i></a>
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                        </div>
+                    </div>
+                    <div class="coach-card">
+                        <img src="https://i.pinimg.com/1200x/af/65/55/af6555a85c61a9dab0a38e0ef306a2e5.jpg" alt="Елена Смирнова" class="coach-card__img">
+                        <h3 class="coach-card__name">Елена Смирнова</h3>
+                        <p class="coach-card__specialty">Плавание, стаж 8 лет</p>
+                        <p class="coach-card__exp">КМС, победительница всероссийских соревнований</p>
+                        <div class="coach-card__social">
+                            <a href="#"><i class="fab fa-vk"></i></a>
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                        </div>
+                    </div>
+                    <div class="coach-card">
+                        <img src="https://i.pinimg.com/1200x/d4/8f/ed/d48fed304f35cb0f6caa5fd5655f35a8.jpg" alt="Анна Иванова" class="coach-card__img">
+                        <h3 class="coach-card__name">Анна Иванова</h3>
+                        <p class="coach-card__specialty">Гимнастика, стаж 15 лет</p>
+                        <p class="coach-card__exp">Заслуженный тренер России</p>
+                        <div class="coach-card__social">
+                            <a href="#"><i class="fab fa-vk"></i></a>
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                        </div>
+                    </div>
+                    <div class="coach-card">
+                        <img src="https://i.pinimg.com/736x/50/e9/7b/50e97b11edbafc5a9c411624625edf82.jpg" alt="Ольга Кузнецова" class="coach-card__img">
+                        <h3 class="coach-card__name">Ольга Кузнецова</h3>
+                        <p class="coach-card__specialty">Баскетбол, стаж 7 лет</p>
+                        <p class="coach-card__exp">Чемпионка Европы среди юниоров</p>
+                        <div class="coach-card__social">
+                            <a href="#"><i class="fab fa-vk"></i></a>
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                        </div>
+                    </div>
+                    <div class="coach-card">
+                        <img src="https://i.pinimg.com/736x/22/6e/23/226e23d20e9305eca38737fef8c8f79c.jpg" alt="Дмитрий Козлов" class="coach-card__img">
+                        <h3 class="coach-card__name">Дмитрий Козлов</h3>
+                        <p class="coach-card__specialty">Дзюдо, стаж 10 лет</p>
+                        <p class="coach-card__exp">Мастер спорта международного класса</p>
+                        <div class="coach-card__social">
+                            <a href="#"><i class="fab fa-vk"></i></a>
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                        </div>
+                    </div>
+                    <div class="coach-card">
+                        <img src="https://i.pinimg.com/736x/e2/fc/23/e2fc23a13a65f725df90ab798214e9ce.jpg" alt="Анна Соколова" class="coach-card__img">
+                        <h3 class="coach-card__name">Анна Соколова</h3>
+                        <p class="coach-card__specialty">Теннис, стаж 6 лет</p>
+                        <p class="coach-card__exp">Кандидат в мастера спорта</p>
+                        <div class="coach-card__social">
+                            <a href="#"><i class="fab fa-vk"></i></a>
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__col">
+                <img src="https://i.pinimg.com/736x/ea/86/2b/ea862b481cc378fbfbc1abc6a2677be1.jpg" alt="Логотип" class="footer__logo">
+                <p>Профессиональная спортивная школа для детей и подростков.</p>
+            </div>
+            <div class="footer__col">
+                <h4>Меню</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О школе</a></li>
+                    <li><a href="directions.html">Направления</a></li>
+                    <li><a href="coaches.html">Тренеры</a></li>
+                    <li><a href="schedule.html">Расписание</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Контакты</h4>
+                <p><i class="fas fa-phone"></i> +7 (123) 456-78-90</p>
+                <p><i class="fas fa-envelope"></i> info@sportschool.ru</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <p>&copy; 2025 Спортивная школа «СпортПрорыв». Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для записи -->
+    <div class="modal" id="enrollModal">
+        <div class="modal__overlay" id="modalOverlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" id="modalClose">&times;</button>
+            <h3>Запись на занятие</h3>
+            <form id="enrollForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Телефон" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email (необязательно)">
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Комментарий или пожелания" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary btn--block">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
